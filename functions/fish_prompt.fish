@@ -11,7 +11,7 @@ function fish_prompt
             case 0
                 set -g __fish_prompt_char '#'
             case '*'
-                set -g __fish_prompt_char 'Ω'
+                set -g __fish_prompt_char 'Σ'
         end
     end
 
@@ -43,7 +43,7 @@ function fish_prompt
     ##
     ## Line 1
     ##
-    echo -n $hotpink'╭─ '$limegreen(pwd|sed "s=$HOME=~=")$turquoise
+    echo -n $hotpink'╭─ '$hostcolor$__fish_prompt_hostname$white $limegreen(pwd|sed "s=$HOME=~=")$turquoise
     __fish_git_prompt " (%s)"
     echo
 
